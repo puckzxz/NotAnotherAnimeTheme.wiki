@@ -1,4 +1,4 @@
-## Unread server styles
+## Unread guild styles
 
 > Working on 30/03/19
 
