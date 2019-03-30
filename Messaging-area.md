@@ -1,6 +1,4 @@
-## Messaging area variations
-
-### Bubble like messages
+## Bubble like messages
 
 > Working on 03/30/2019
 
