@@ -1,5 +1,7 @@
 ## Unread server styles
 
+> Working on 30/03/19
+
 | DEFAULT| DOT LEFT | DOT RIGHT |
 |:------------- |:-------------|:-------------|
 | ![](https://cdn.discordapp.com/attachments/561643211714723840/561645980316073984/unknown.png)       | ![](https://cdn.discordapp.com/attachments/561643211714723840/561646347435114509/unknown.png) | ![](https://cdn.discordapp.com/attachments/561643211714723840/561646774343827477/unknown.png) |
