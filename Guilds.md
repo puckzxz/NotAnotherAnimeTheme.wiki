@@ -124,7 +124,7 @@
 }
 ```
 
-### Pulse
+### Shake
 
 ```css
 /* RECOMMENDED: 2s animation*/
