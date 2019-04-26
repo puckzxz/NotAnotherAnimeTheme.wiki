@@ -46,7 +46,7 @@
 
 ```css
 /* some posibilities */
-.theme-dark .unread-2OHH1w:before {
+.item-2hkk8m {
   animation: rainbow/bounce/pulse/shake 1s/2s/3s linear infinite;
 }
 ```
@@ -54,7 +54,7 @@
 
 ```css
 /* RECOMMENDED: 2s animation*/
-.theme-dark .unread-2OHH1w:before {
+.item-2hkk8m {
   animation: bounce 2s linear infinite !important;
 }
 ```
@@ -99,7 +99,7 @@
 
 ```css
 /* RECOMMENDED: 1s animation*/
-.theme-dark .unread-2OHH1w:before {
+.item-2hkk8m {
   animation: pulse 1s linear infinite !important;
 }
 ```
@@ -128,7 +128,7 @@
 
 ```css
 /* RECOMMENDED: 2s animation*/
-.theme-dark .unread-2OHH1w:before {
+.item-2hkk8m {
   animation: shake 2s linear infinite !important;
 }
 ```
