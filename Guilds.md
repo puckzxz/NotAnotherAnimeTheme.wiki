@@ -38,7 +38,7 @@
 
 ## Unread server animations
 
-> Working on 30/03/19
+> Working on 26/04/19
 
 | DEFAULT| BOUNCE | PULSE | SHAKE |
 |:------------- |:-------------|:-------------|:-------------|
