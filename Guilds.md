@@ -49,6 +49,8 @@
 .item-2hkk8m {
   animation: bounce 2s linear infinite !important;
 }
+
+.wrapper-sa6paO{height:58px;}.pill-31IEus{top:-6px;}.item-2hkk8m{top: 6px;}
 ```
 
 ```css
