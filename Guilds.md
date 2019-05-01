@@ -1,6 +1,6 @@
 ## Unread guild styles
 
-> Working on 30/03/19
+> Working on 01/05/19
 
 | DEFAULT| DOT LEFT | DOT RIGHT |
 |:------------- |:-------------|:-------------|
@@ -8,31 +8,23 @@
 
 ```css
 /* DOT LEFT */
-.selected-nT-gM3:before, .unread-2OHH1w:before {
-    border-radius: 50%;
-    content: " ";
-    height: 12px;
+.item-2hkk8m {
+    border: none;
+    background: var(--main-color);
     width: 12px;
-    position: absolute;
-    margin-top: 0;
-    top: 0;
+    height: 12px !important;
     left: 0;
-    z-index: 1;
+    z-index: 10;
 }
 ``` 
 ```css
 /* DOT RIGHT */
-.selected-nT-gM3:before, .unread-2OHH1w:before {
-    border-radius: 50%;
-    content: " ";
-    height: 12px;
+.item-2hkk8m {
+    border: none;
+    background: var(--main-color);
     width: 12px;
-    position: absolute;
-    margin-top: 0;
-    top: 0;
-    left: auto;
-    right: 0;
-    z-index: 1;
+    height: 12px !important;
+    z-index: 10;
 }
 ```
 
